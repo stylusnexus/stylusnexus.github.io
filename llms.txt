@@ -28,6 +28,7 @@
 
 - [Music Coach](https://stylusnexus.github.io/music-coach/): Free Mac app: learn to make music and learn GarageBand, no instrument needed. Guided lessons; bring your own key for the coach. MIT. Repo: https://github.com/stylusnexus/music-coach
 - [Statistics for AI](https://stylusnexus.github.io/statistics-for-ai/): Course: ten lessons on the statistics that run AI systems, with real ML examples. Self-contained HTML. CC BY 4.0. Repo: https://github.com/stylusnexus/statistics-for-ai
+- [AIGP Exam Prep](https://stylusnexus.github.io/aigp-exam-prep/): Course: Unofficial twelve-lesson study course for the IAPP AIGP AI governance exam. All rights reserved. Repo: https://github.com/stylusnexus/aigp-exam-prep
 
 ## Developer utilities
 
